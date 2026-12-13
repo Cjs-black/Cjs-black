@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Carlos Rosales 👋
 
-<!--
-**Cjs-black/Cjs-black** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems Engineering Student (UNAP, Peru) | Full Stack Developer | Spanish (Native) & English (Advanced)**
 
-Here are some ideas to get you started:
+I enjoy building web applications, authentication systems, serverless APIs, and machine learning projects. Currently looking for internships, junior developer roles, or collaborative software projects — open to remote opportunities worldwide.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+- **Frontend:** JavaScript (ES6+), React, Vite, HTML5, CSS3
+- **Backend & Databases:** Node.js, Python, SQL, PostgreSQL, Supabase, Vercel Serverless Functions
+- **Machine Learning & Data:** TensorFlow / Keras, scikit-learn, pandas, NumPy, Matplotlib
+- **Tools:** Git, GitHub, Vercel
+
+### Featured Projects
+- **[Detección Automática de Ataques en Redes de Datos](https://github.com/Cjs-black/Detecci-n-Autom-tica-de-Ataques-en-Redes-de-Datos)** — MLP neural network in Python/TensorFlow for network intrusion detection (NSL-KDD).
+- **[SecureAuth](https://github.com/Cjs-black/auten)** ([Live Demo](https://auten-eight.vercel.app)) — Web MFA authentication platform with Google OAuth, OTP & TOTP MFA using Supabase.
+- **[SecureVault API](https://github.com/Cjs-black/securevault-api)** — Serverless 2FA OTP REST API with Node.js, Vercel & Supabase (PostgreSQL).
+- **[SocialMVP](https://github.com/Cjs-black/mvp)** — Social network SPA prototype built with React & Vite.
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/carlos-rosales-dev](https://www.linkedin.com/in/carlos-rosales-dev)
